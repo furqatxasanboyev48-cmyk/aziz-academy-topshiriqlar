@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`█████████████░░░░░░░` **64%**  (115/179 mavzu)
+`█████████████░░░░░░░` **65%**  (116/179 mavzu)
 
-- ⭐ Jami ball: **140770**
-- 📤 GitHubga yuborilgan topshiriqlar: **1678**
+- ⭐ Jami ball: **142635**
+- 📤 GitHubga yuborilgan topshiriqlar: **1679**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **dataclasses ⭐ - sodda model yozishning zamonaviy yo'li**
+**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari**
 
-➡️ Keyingi mavzu: *🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari*
+➡️ Keyingi mavzu: *🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -31,8 +31,8 @@
 - ✅ Dunder metodlar - 1: __str__, __repr__
 - ✅ Dunder metodlar - 2: __len__, __eq__, __lt__
 - ✅ Abstract Base Class (ABC) - abc moduli, majburiy metodlar
-- ✅ dataclasses ⭐ - sodda model yozishning zamonaviy yo'li  ← yetgan joyingiz
-- ⬜ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari
+- ✅ dataclasses ⭐ - sodda model yozishning zamonaviy yo'li
+- ✅ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari  ← yetgan joyingiz
 - ⬜ 🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash
 - ⬜ OOP dizayn tamoyillari - SOLID'ga qisqa kirish
 - ⬜ Mustahkamlash 🔁 - OOP bo'yicha kompleks masala
@@ -51,7 +51,7 @@
 | 6 | ✅ Funksiyalar | `██████████` 100% | 12/12 |
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
-| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `████████░░` 78% | 14/18 |
+| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `████████░░` 83% | 15/18 |
 | 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
@@ -66,4 +66,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-11-29 13:41</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-11-30 10:18</sub>
