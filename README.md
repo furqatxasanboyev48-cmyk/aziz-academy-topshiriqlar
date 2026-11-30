@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`█████████████░░░░░░░` **65%**  (116/179 mavzu)
+`█████████████░░░░░░░` **65%**  (117/179 mavzu)
 
-- ⭐ Jami ball: **142715**
-- 📤 GitHubga yuborilgan topshiriqlar: **1693**
+- ⭐ Jami ball: **143296**
+- 📤 GitHubga yuborilgan topshiriqlar: **1694**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari**
+**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash**
 
-➡️ Keyingi mavzu: *🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash*
+➡️ Keyingi mavzu: *OOP dizayn tamoyillari - SOLID'ga qisqa kirish*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -32,8 +32,8 @@
 - ✅ Dunder metodlar - 2: __len__, __eq__, __lt__
 - ✅ Abstract Base Class (ABC) - abc moduli, majburiy metodlar
 - ✅ dataclasses ⭐ - sodda model yozishning zamonaviy yo'li
-- ✅ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari  ← yetgan joyingiz
-- ⬜ 🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash
+- ✅ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari
+- ✅ 🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash  ← yetgan joyingiz
 - ⬜ OOP dizayn tamoyillari - SOLID'ga qisqa kirish
 - ⬜ Mustahkamlash 🔁 - OOP bo'yicha kompleks masala
 
@@ -51,7 +51,7 @@
 | 6 | ✅ Funksiyalar | `██████████` 100% | 12/12 |
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
-| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `████████░░` 83% | 15/18 |
+| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `█████████░` 89% | 16/18 |
 | 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
@@ -66,4 +66,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-11-30 13:22</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-11-30 14:59</sub>
