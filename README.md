@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`█████████████░░░░░░░` **65%**  (117/179 mavzu)
+`█████████████░░░░░░░` **66%**  (118/179 mavzu)
 
-- ⭐ Jami ball: **143546**
-- 📤 GitHubga yuborilgan topshiriqlar: **1708**
+- ⭐ Jami ball: **144231**
+- 📤 GitHubga yuborilgan topshiriqlar: **1709**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash**
+**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **OOP dizayn tamoyillari - SOLID'ga qisqa kirish**
 
-➡️ Keyingi mavzu: *OOP dizayn tamoyillari - SOLID'ga qisqa kirish*
+➡️ Keyingi mavzu: *Mustahkamlash 🔁 - OOP bo'yicha kompleks masala*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -33,8 +33,8 @@
 - ✅ Abstract Base Class (ABC) - abc moduli, majburiy metodlar
 - ✅ dataclasses ⭐ - sodda model yozishning zamonaviy yo'li
 - ✅ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari
-- ✅ 🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash  ← yetgan joyingiz
-- ⬜ OOP dizayn tamoyillari - SOLID'ga qisqa kirish
+- ✅ 🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash
+- ✅ OOP dizayn tamoyillari - SOLID'ga qisqa kirish  ← yetgan joyingiz
 - ⬜ Mustahkamlash 🔁 - OOP bo'yicha kompleks masala
 
 </details>
@@ -51,7 +51,7 @@
 | 6 | ✅ Funksiyalar | `██████████` 100% | 12/12 |
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
-| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `█████████░` 89% | 16/18 |
+| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `█████████░` 94% | 17/18 |
 | 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
@@ -66,4 +66,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-01 10:37</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-01 13:05</sub>
