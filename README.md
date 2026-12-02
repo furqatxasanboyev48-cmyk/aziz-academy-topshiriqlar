@@ -4,16 +4,14 @@
 
 ## 📊 Umumiy progress
 
-`█████████████░░░░░░░` **66%**  (118/179 mavzu)
+`█████████████░░░░░░░` **66%**  (119/179 mavzu)
 
-- ⭐ Jami ball: **144581**
-- 📤 GitHubga yuborilgan topshiriqlar: **1723**
+- ⭐ Jami ball: **144766**
+- 📤 GitHubga yuborilgan topshiriqlar: **1724**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **OOP dizayn tamoyillari - SOLID'ga qisqa kirish**
-
-➡️ Keyingi mavzu: *Mustahkamlash 🔁 - OOP bo'yicha kompleks masala*
+**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **Mustahkamlash 🔁 - OOP bo'yicha kompleks masala**
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -34,8 +32,8 @@
 - ✅ dataclasses ⭐ - sodda model yozishning zamonaviy yo'li
 - ✅ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari
 - ✅ 🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash
-- ✅ OOP dizayn tamoyillari - SOLID'ga qisqa kirish  ← yetgan joyingiz
-- ⬜ Mustahkamlash 🔁 - OOP bo'yicha kompleks masala
+- ✅ OOP dizayn tamoyillari - SOLID'ga qisqa kirish
+- ✅ Mustahkamlash 🔁 - OOP bo'yicha kompleks masala  ← yetgan joyingiz
 
 </details>
 
@@ -51,7 +49,7 @@
 | 6 | ✅ Funksiyalar | `██████████` 100% | 12/12 |
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
-| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `█████████░` 94% | 17/18 |
+| 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
 | 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
@@ -66,4 +64,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-02 12:58</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-02 13:45</sub>
