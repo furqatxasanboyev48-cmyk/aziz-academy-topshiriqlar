@@ -4,36 +4,30 @@
 
 ## 📊 Umumiy progress
 
-`█████████████░░░░░░░` **66%**  (119/179 mavzu)
+`█████████████░░░░░░░` **67%**  (120/179 mavzu)
 
-- ⭐ Jami ball: **152778**
-- 📤 GitHubga yuborilgan topshiriqlar: **1788**
+- ⭐ Jami ball: **153436**
+- 📤 GitHubga yuborilgan topshiriqlar: **1789**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **Mustahkamlash 🔁 - OOP bo'yicha kompleks masala**
+**MODUL 10 — Iterator, Generator, Decorator** → **Iterator protokoli ⭐ - __iter__, __next__**
+
+➡️ Keyingi mavzu: *O'z iteratoringiz 🛠 - maxsus iterator klass yozish*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
 
-- ✅ OOP tushunchasi ⭐ - 4 ustun: inkapsulyatsiya, meros, polimorfizm, abstraksiya
-- ✅ Class va obyekt ⭐ - __init__, atributlar
-- ✅ Metodlar va self ⭐ - instance metodlar
-- ✅ Inkapsulyatsiya - private atributlar (_, __ konvensiya)
-- ✅ @property ⭐ - getter/setter to'g'ri yo'li
-- ✅ classmethod va staticmethod - turli metod turlari
-- ✅ Meros (Inheritance) ⭐ - class Child(Parent)
-- ✅ super() va override - ota-klass metodini chaqirish
-- ✅ Polimorfizm - bir metod, turli xulq
-- ✅ Composition vs Inheritance ⭐ - qachon meros, qachon kompozitsiya
-- ✅ Dunder metodlar - 1: __str__, __repr__
-- ✅ Dunder metodlar - 2: __len__, __eq__, __lt__
-- ✅ Abstract Base Class (ABC) - abc moduli, majburiy metodlar
-- ✅ dataclasses ⭐ - sodda model yozishning zamonaviy yo'li
-- ✅ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari
-- ✅ 🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash
-- ✅ OOP dizayn tamoyillari - SOLID'ga qisqa kirish
-- ✅ Mustahkamlash 🔁 - OOP bo'yicha kompleks masala  ← yetgan joyingiz
+- ✅ Iterator protokoli ⭐ - __iter__, __next__  ← yetgan joyingiz
+- ⬜ O'z iteratoringiz 🛠 - maxsus iterator klass yozish
+- ⬜ Generatorlar ⭐ - yield, xotira tejamkorligi
+- ⬜ Generator expressions - (x for x in ...)
+- ⬜ itertools moduli - count, cycle, chain, groupby
+- ⬜ Dekoratorlarga kirish ⭐ - funksiya ichida funksiya, closure
+- ⬜ Amaliy decorator - log, vaqt o'lchash, cache (@lru_cache)
+- ⬜ Context manager yaratish - __enter__, __exit__, @contextmanager
+- ⬜ 🛠 Loyiha: Mini framework - dekorator asosida route tizimi
+- ⬜ Mustahkamlash 🔁 - generator + decorator amaliy masala
 
 </details>
 
@@ -50,7 +44,7 @@
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
-| 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
+| 10 | 🔸 Iterator, Generator, Decorator | `█░░░░░░░░░` 10% | 1/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
@@ -64,4 +58,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-04 09:01</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-04 12:14</sub>
