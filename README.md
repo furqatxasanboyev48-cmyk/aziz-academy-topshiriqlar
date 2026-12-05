@@ -4,23 +4,23 @@
 
 ## 📊 Umumiy progress
 
-`██████████████░░░░░░` **68%**  (121/179 mavzu)
+`██████████████░░░░░░` **68%**  (122/179 mavzu)
 
-- ⭐ Jami ball: **164047**
-- 📤 GitHubga yuborilgan topshiriqlar: **1877**
+- ⭐ Jami ball: **164843**
+- 📤 GitHubga yuborilgan topshiriqlar: **1878**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 10 — Iterator, Generator, Decorator** → **O'z iteratoringiz 🛠 - maxsus iterator klass yozish**
+**MODUL 10 — Iterator, Generator, Decorator** → **Generatorlar ⭐ - yield, xotira tejamkorligi**
 
-➡️ Keyingi mavzu: *Generatorlar ⭐ - yield, xotira tejamkorligi*
+➡️ Keyingi mavzu: *Generator expressions - (x for x in ...)*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
 
 - ✅ Iterator protokoli ⭐ - __iter__, __next__
-- ✅ O'z iteratoringiz 🛠 - maxsus iterator klass yozish  ← yetgan joyingiz
-- ⬜ Generatorlar ⭐ - yield, xotira tejamkorligi
+- ✅ O'z iteratoringiz 🛠 - maxsus iterator klass yozish
+- ✅ Generatorlar ⭐ - yield, xotira tejamkorligi  ← yetgan joyingiz
 - ⬜ Generator expressions - (x for x in ...)
 - ⬜ itertools moduli - count, cycle, chain, groupby
 - ⬜ Dekoratorlarga kirish ⭐ - funksiya ichida funksiya, closure
@@ -44,7 +44,7 @@
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
-| 10 | 🔸 Iterator, Generator, Decorator | `██░░░░░░░░` 20% | 2/10 |
+| 10 | 🔸 Iterator, Generator, Decorator | `███░░░░░░░` 30% | 3/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
@@ -58,4 +58,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-05 14:44</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-05 16:01</sub>
