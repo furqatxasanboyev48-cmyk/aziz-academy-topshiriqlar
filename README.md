@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`██████████████░░░░░░` **69%**  (123/179 mavzu)
+`██████████████░░░░░░` **69%**  (124/179 mavzu)
 
-- ⭐ Jami ball: **167344**
-- 📤 GitHubga yuborilgan topshiriqlar: **1915**
+- ⭐ Jami ball: **168209**
+- 📤 GitHubga yuborilgan topshiriqlar: **1916**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 10 — Iterator, Generator, Decorator** → **Generator expressions - (x for x in ...)**
+**MODUL 10 — Iterator, Generator, Decorator** → **itertools moduli - count, cycle, chain, groupby**
 
-➡️ Keyingi mavzu: *itertools moduli - count, cycle, chain, groupby*
+➡️ Keyingi mavzu: *Dekoratorlarga kirish ⭐ - funksiya ichida funksiya, closure*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -21,8 +21,8 @@
 - ✅ Iterator protokoli ⭐ - __iter__, __next__
 - ✅ O'z iteratoringiz 🛠 - maxsus iterator klass yozish
 - ✅ Generatorlar ⭐ - yield, xotira tejamkorligi
-- ✅ Generator expressions - (x for x in ...)  ← yetgan joyingiz
-- ⬜ itertools moduli - count, cycle, chain, groupby
+- ✅ Generator expressions - (x for x in ...)
+- ✅ itertools moduli - count, cycle, chain, groupby  ← yetgan joyingiz
 - ⬜ Dekoratorlarga kirish ⭐ - funksiya ichida funksiya, closure
 - ⬜ Amaliy decorator - log, vaqt o'lchash, cache (@lru_cache)
 - ⬜ Context manager yaratish - __enter__, __exit__, @contextmanager
@@ -44,7 +44,7 @@
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
-| 10 | 🔸 Iterator, Generator, Decorator | `████░░░░░░` 40% | 4/10 |
+| 10 | 🔸 Iterator, Generator, Decorator | `█████░░░░░` 50% | 5/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
@@ -58,4 +58,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-06 15:29</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-07 10:03</sub>
