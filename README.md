@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`██████████████░░░░░░` **70%**  (125/179 mavzu)
+`██████████████░░░░░░` **70%**  (126/179 mavzu)
 
-- ⭐ Jami ball: **173668**
-- 📤 GitHubga yuborilgan topshiriqlar: **1969**
+- ⭐ Jami ball: **174319**
+- 📤 GitHubga yuborilgan topshiriqlar: **1970**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 10 — Iterator, Generator, Decorator** → **Dekoratorlarga kirish ⭐ - funksiya ichida funksiya, closure**
+**MODUL 10 — Iterator, Generator, Decorator** → **Amaliy decorator - log, vaqt o'lchash, cache (@lru_cache)**
 
-➡️ Keyingi mavzu: *Amaliy decorator - log, vaqt o'lchash, cache (@lru_cache)*
+➡️ Keyingi mavzu: *Context manager yaratish - __enter__, __exit__, @contextmanager*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -23,8 +23,8 @@
 - ✅ Generatorlar ⭐ - yield, xotira tejamkorligi
 - ✅ Generator expressions - (x for x in ...)
 - ✅ itertools moduli - count, cycle, chain, groupby
-- ✅ Dekoratorlarga kirish ⭐ - funksiya ichida funksiya, closure  ← yetgan joyingiz
-- ⬜ Amaliy decorator - log, vaqt o'lchash, cache (@lru_cache)
+- ✅ Dekoratorlarga kirish ⭐ - funksiya ichida funksiya, closure
+- ✅ Amaliy decorator - log, vaqt o'lchash, cache (@lru_cache)  ← yetgan joyingiz
 - ⬜ Context manager yaratish - __enter__, __exit__, @contextmanager
 - ⬜ 🛠 Loyiha: Mini framework - dekorator asosida route tizimi
 - ⬜ Mustahkamlash 🔁 - generator + decorator amaliy masala
@@ -44,7 +44,7 @@
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
-| 10 | 🔸 Iterator, Generator, Decorator | `██████░░░░` 60% | 6/10 |
+| 10 | 🔸 Iterator, Generator, Decorator | `███████░░░` 70% | 7/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
@@ -58,4 +58,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-08 13:46</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-09 10:08</sub>
