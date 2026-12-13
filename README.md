@@ -4,23 +4,23 @@
 
 ## 📊 Umumiy progress
 
-`███████████████░░░░░` **73%**  (131/179 mavzu)
+`███████████████░░░░░` **74%**  (132/179 mavzu)
 
-- ⭐ Jami ball: **179051**
+- ⭐ Jami ball: **179381**
 - 📤 GitHubga yuborilgan topshiriqlar: **1999**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 11 — Git va Version Control** → **Asosiy Git ⭐ - init, add, commit, status, log**
+**MODUL 11 — Git va Version Control** → **Branch va merge - tarmoqlar bilan ishlash**
 
-➡️ Keyingi mavzu: *Branch va merge - tarmoqlar bilan ishlash*
+➡️ Keyingi mavzu: *GitHub bilan ishlash ⭐ - push, pull, clone, remote*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
 
 - ✅ Version control nima ⭐ - nega kerak, Git tushunchasi
-- ✅ Asosiy Git ⭐ - init, add, commit, status, log  ← yetgan joyingiz
-- ⬜ Branch va merge - tarmoqlar bilan ishlash
+- ✅ Asosiy Git ⭐ - init, add, commit, status, log
+- ✅ Branch va merge - tarmoqlar bilan ishlash  ← yetgan joyingiz
 - ⬜ GitHub bilan ishlash ⭐ - push, pull, clone, remote
 - ⬜ Hamkorlik - fork, Pull Request, code review asoslari
 - ⬜ 🛠 Amaliy: Portfolioni GitHub'ga joylash - README, .gitignore
@@ -41,7 +41,7 @@
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
 | 10 | ✅ Iterator, Generator, Decorator | `██████████` 100% | 10/10 |
-| 11 | 🔸 Git va Version Control | `███░░░░░░░` 33% | 2/6 |
+| 11 | 🔸 Git va Version Control | `█████░░░░░` 50% | 3/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
 | 14 | ⬜ Web Asoslari | `░░░░░░░░░░` 0% | 0/10 |
@@ -54,4 +54,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-13 10:30</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-13 11:40</sub>
