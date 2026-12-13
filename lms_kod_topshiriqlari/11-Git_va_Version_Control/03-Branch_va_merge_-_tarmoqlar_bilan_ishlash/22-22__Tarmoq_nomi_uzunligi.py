@@ -1,0 +1,1 @@
+print("Ha" if len(input()) <= 20 else "Yo'q")
