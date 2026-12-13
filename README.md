@@ -4,30 +4,26 @@
 
 ## 📊 Umumiy progress
 
-`██████████████░░░░░░` **70%**  (126/179 mavzu)
+`███████████████░░░░░` **73%**  (130/179 mavzu)
 
-- ⭐ Jami ball: **174439**
+- ⭐ Jami ball: **178168**
 - 📤 GitHubga yuborilgan topshiriqlar: **1984**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 10 — Iterator, Generator, Decorator** → **Amaliy decorator - log, vaqt o'lchash, cache (@lru_cache)**
+**MODUL 11 — Git va Version Control** → **Version control nima ⭐ - nega kerak, Git tushunchasi**
 
-➡️ Keyingi mavzu: *Context manager yaratish - __enter__, __exit__, @contextmanager*
+➡️ Keyingi mavzu: *Asosiy Git ⭐ - init, add, commit, status, log*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
 
-- ✅ Iterator protokoli ⭐ - __iter__, __next__
-- ✅ O'z iteratoringiz 🛠 - maxsus iterator klass yozish
-- ✅ Generatorlar ⭐ - yield, xotira tejamkorligi
-- ✅ Generator expressions - (x for x in ...)
-- ✅ itertools moduli - count, cycle, chain, groupby
-- ✅ Dekoratorlarga kirish ⭐ - funksiya ichida funksiya, closure
-- ✅ Amaliy decorator - log, vaqt o'lchash, cache (@lru_cache)  ← yetgan joyingiz
-- ⬜ Context manager yaratish - __enter__, __exit__, @contextmanager
-- ⬜ 🛠 Loyiha: Mini framework - dekorator asosida route tizimi
-- ⬜ Mustahkamlash 🔁 - generator + decorator amaliy masala
+- ✅ Version control nima ⭐ - nega kerak, Git tushunchasi  ← yetgan joyingiz
+- ⬜ Asosiy Git ⭐ - init, add, commit, status, log
+- ⬜ Branch va merge - tarmoqlar bilan ishlash
+- ⬜ GitHub bilan ishlash ⭐ - push, pull, clone, remote
+- ⬜ Hamkorlik - fork, Pull Request, code review asoslari
+- ⬜ 🛠 Amaliy: Portfolioni GitHub'ga joylash - README, .gitignore
 
 </details>
 
@@ -44,8 +40,8 @@
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
-| 10 | 🔸 Iterator, Generator, Decorator | `███████░░░` 70% | 7/10 |
-| 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
+| 10 | ✅ Iterator, Generator, Decorator | `██████████` 100% | 10/10 |
+| 11 | 🔸 Git va Version Control | `██░░░░░░░░` 17% | 1/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
 | 14 | ⬜ Web Asoslari | `░░░░░░░░░░` 0% | 0/10 |
@@ -58,4 +54,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-09 13:43</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-13 06:12</sub>
