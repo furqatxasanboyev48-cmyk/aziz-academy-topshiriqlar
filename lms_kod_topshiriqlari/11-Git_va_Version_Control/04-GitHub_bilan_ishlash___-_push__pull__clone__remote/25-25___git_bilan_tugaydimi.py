@@ -1,0 +1,1 @@
+print('Ha' if input().endswith('.git') else "Yo'q")
