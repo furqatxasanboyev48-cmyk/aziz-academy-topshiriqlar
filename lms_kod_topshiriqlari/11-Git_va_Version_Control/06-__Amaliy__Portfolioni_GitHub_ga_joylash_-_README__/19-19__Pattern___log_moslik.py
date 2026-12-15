@@ -1,0 +1,1 @@
+print('Mos' if input().endswith('.log') else 'Mos emas')
