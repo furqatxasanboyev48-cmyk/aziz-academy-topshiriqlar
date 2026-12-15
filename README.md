@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`███████████████░░░░░` **74%**  (133/179 mavzu)
+`███████████████░░░░░` **75%**  (134/179 mavzu)
 
-- ⭐ Jami ball: **181751**
-- 📤 GitHubga yuborilgan topshiriqlar: **2029**
+- ⭐ Jami ball: **182608**
+- 📤 GitHubga yuborilgan topshiriqlar: **2030**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 11 — Git va Version Control** → **GitHub bilan ishlash ⭐ - push, pull, clone, remote**
+**MODUL 11 — Git va Version Control** → **Hamkorlik - fork, Pull Request, code review asoslari**
 
-➡️ Keyingi mavzu: *Hamkorlik - fork, Pull Request, code review asoslari*
+➡️ Keyingi mavzu: *🛠 Amaliy: Portfolioni GitHub'ga joylash - README, .gitignore*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -21,8 +21,8 @@
 - ✅ Version control nima ⭐ - nega kerak, Git tushunchasi
 - ✅ Asosiy Git ⭐ - init, add, commit, status, log
 - ✅ Branch va merge - tarmoqlar bilan ishlash
-- ✅ GitHub bilan ishlash ⭐ - push, pull, clone, remote  ← yetgan joyingiz
-- ⬜ Hamkorlik - fork, Pull Request, code review asoslari
+- ✅ GitHub bilan ishlash ⭐ - push, pull, clone, remote
+- ✅ Hamkorlik - fork, Pull Request, code review asoslari  ← yetgan joyingiz
 - ⬜ 🛠 Amaliy: Portfolioni GitHub'ga joylash - README, .gitignore
 
 </details>
@@ -41,7 +41,7 @@
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
 | 10 | ✅ Iterator, Generator, Decorator | `██████████` 100% | 10/10 |
-| 11 | 🔸 Git va Version Control | `███████░░░` 67% | 4/6 |
+| 11 | 🔸 Git va Version Control | `████████░░` 83% | 5/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
 | 14 | ⬜ Web Asoslari | `░░░░░░░░░░` 0% | 0/10 |
@@ -54,4 +54,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-15 11:03</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-15 12:54</sub>
