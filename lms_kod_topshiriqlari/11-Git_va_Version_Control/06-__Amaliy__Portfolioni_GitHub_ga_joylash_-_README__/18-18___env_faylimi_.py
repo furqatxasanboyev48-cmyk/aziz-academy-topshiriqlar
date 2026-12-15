@@ -1,0 +1,1 @@
+print('Ha' if input() == '.env' else "Yo'q")
