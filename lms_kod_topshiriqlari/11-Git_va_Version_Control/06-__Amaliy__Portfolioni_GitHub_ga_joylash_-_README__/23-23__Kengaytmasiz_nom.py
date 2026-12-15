@@ -1,0 +1,1 @@
+print(input().rsplit('.', 1)[0])
