@@ -1,0 +1,1 @@
+print('Maxfiy' if input().startswith('.') else 'Oddiy')
