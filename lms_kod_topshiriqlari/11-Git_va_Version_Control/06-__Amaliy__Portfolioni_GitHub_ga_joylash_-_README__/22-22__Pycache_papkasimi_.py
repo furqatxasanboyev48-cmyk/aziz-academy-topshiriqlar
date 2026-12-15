@@ -1,0 +1,1 @@
+print('Ignore' if input() == '__pycache__' else 'Saqlash')
