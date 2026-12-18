@@ -4,24 +4,32 @@
 
 ## 📊 Umumiy progress
 
-`███████████████░░░░░` **75%**  (135/179 mavzu)
+`███████████████░░░░░` **76%**  (136/179 mavzu)
 
-- ⭐ Jami ball: **183719**
-- 📤 GitHubga yuborilgan topshiriqlar: **2059**
+- ⭐ Jami ball: **184609**
+- 📤 GitHubga yuborilgan topshiriqlar: **2060**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 11 — Git va Version Control** → **🛠 Amaliy: Portfolioni GitHub'ga joylash - README, .gitignore**
+**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **Big O - chuqurroq ⭐ - vaqt va xotira murakkabligi**
+
+➡️ Keyingi mavzu: *Saralash - 1: Bubble sort, Selection sort*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
 
-- ✅ Version control nima ⭐ - nega kerak, Git tushunchasi
-- ✅ Asosiy Git ⭐ - init, add, commit, status, log
-- ✅ Branch va merge - tarmoqlar bilan ishlash
-- ✅ GitHub bilan ishlash ⭐ - push, pull, clone, remote
-- ✅ Hamkorlik - fork, Pull Request, code review asoslari
-- ✅ 🛠 Amaliy: Portfolioni GitHub'ga joylash - README, .gitignore  ← yetgan joyingiz
+- ✅ Big O - chuqurroq ⭐ - vaqt va xotira murakkabligi  ← yetgan joyingiz
+- ⬜ Saralash - 1: Bubble sort, Selection sort
+- ⬜ Saralash - 2 ⭐ - Merge sort, Quick sort g'oyasi
+- ⬜ Python sort() ichida - Timsort, key parametr
+- ⬜ Izlash ⭐ - Linear search vs Binary search
+- ⬜ Stack (stek) - LIFO, list bilan amalga oshirish
+- ⬜ Queue (navbat) - FIFO, deque bilan
+- ⬜ Linked List - bog'langan ro'yxat (tushuncha + amaliyot)
+- ⬜ Hash table - dict qanday ishlaydi (ichki mexanizm)
+- ⬜ Tree - kirish: daraxt strukturasi, BST asoslari
+- ⬜ 🛠 Loyiha: Algoritmik masalalar to'plami - 10 ta klassik masala
+- ⬜ Mustahkamlash 🔁 - LeetCode uslubidagi masalalar
 
 </details>
 
@@ -40,7 +48,7 @@
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
 | 10 | ✅ Iterator, Generator, Decorator | `██████████` 100% | 10/10 |
 | 11 | ✅ Git va Version Control | `██████████` 100% | 6/6 |
-| 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
+| 12 | 🔸 Algoritmlar va Ma'lumot Strukturalari | `█░░░░░░░░░` 8% | 1/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
 | 14 | ⬜ Web Asoslari | `░░░░░░░░░░` 0% | 0/10 |
 | 15 | ⬜ Ma'lumotlar Bazasi va Concurrency | `░░░░░░░░░░` 0% | 0/8 |
@@ -52,4 +60,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-16 10:05</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-18 10:09</sub>
