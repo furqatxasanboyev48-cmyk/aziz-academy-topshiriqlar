@@ -4,23 +4,23 @@
 
 ## 📊 Umumiy progress
 
-`███████████████░░░░░` **77%**  (137/179 mavzu)
+`███████████████░░░░░` **77%**  (138/179 mavzu)
 
-- ⭐ Jami ball: **185725**
-- 📤 GitHubga yuborilgan topshiriqlar: **2089**
+- ⭐ Jami ball: **186556**
+- 📤 GitHubga yuborilgan topshiriqlar: **2090**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **Saralash - 1: Bubble sort, Selection sort**
+**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **Saralash - 2 ⭐ - Merge sort, Quick sort g'oyasi**
 
-➡️ Keyingi mavzu: *Saralash - 2 ⭐ - Merge sort, Quick sort g'oyasi*
+➡️ Keyingi mavzu: *Python sort() ichida - Timsort, key parametr*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
 
 - ✅ Big O - chuqurroq ⭐ - vaqt va xotira murakkabligi
-- ✅ Saralash - 1: Bubble sort, Selection sort  ← yetgan joyingiz
-- ⬜ Saralash - 2 ⭐ - Merge sort, Quick sort g'oyasi
+- ✅ Saralash - 1: Bubble sort, Selection sort
+- ✅ Saralash - 2 ⭐ - Merge sort, Quick sort g'oyasi  ← yetgan joyingiz
 - ⬜ Python sort() ichida - Timsort, key parametr
 - ⬜ Izlash ⭐ - Linear search vs Binary search
 - ⬜ Stack (stek) - LIFO, list bilan amalga oshirish
@@ -48,7 +48,7 @@
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
 | 10 | ✅ Iterator, Generator, Decorator | `██████████` 100% | 10/10 |
 | 11 | ✅ Git va Version Control | `██████████` 100% | 6/6 |
-| 12 | 🔸 Algoritmlar va Ma'lumot Strukturalari | `██░░░░░░░░` 17% | 2/12 |
+| 12 | 🔸 Algoritmlar va Ma'lumot Strukturalari | `██░░░░░░░░` 25% | 3/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
 | 14 | ⬜ Web Asoslari | `░░░░░░░░░░` 0% | 0/10 |
 | 15 | ⬜ Ma'lumotlar Bazasi va Concurrency | `░░░░░░░░░░` 0% | 0/8 |
@@ -60,4 +60,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-19 07:46</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-19 13:15</sub>
