@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`████████████████░░░░` **78%**  (139/179 mavzu)
+`████████████████░░░░` **78%**  (140/179 mavzu)
 
-- ⭐ Jami ball: **187121**
-- 📤 GitHubga yuborilgan topshiriqlar: **2119**
+- ⭐ Jami ball: **188487**
+- 📤 GitHubga yuborilgan topshiriqlar: **2120**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **Python sort() ichida - Timsort, key parametr**
+**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **Izlash ⭐ - Linear search vs Binary search**
 
-➡️ Keyingi mavzu: *Izlash ⭐ - Linear search vs Binary search*
+➡️ Keyingi mavzu: *Stack (stek) - LIFO, list bilan amalga oshirish*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -21,8 +21,8 @@
 - ✅ Big O - chuqurroq ⭐ - vaqt va xotira murakkabligi
 - ✅ Saralash - 1: Bubble sort, Selection sort
 - ✅ Saralash - 2 ⭐ - Merge sort, Quick sort g'oyasi
-- ✅ Python sort() ichida - Timsort, key parametr  ← yetgan joyingiz
-- ⬜ Izlash ⭐ - Linear search vs Binary search
+- ✅ Python sort() ichida - Timsort, key parametr
+- ✅ Izlash ⭐ - Linear search vs Binary search  ← yetgan joyingiz
 - ⬜ Stack (stek) - LIFO, list bilan amalga oshirish
 - ⬜ Queue (navbat) - FIFO, deque bilan
 - ⬜ Linked List - bog'langan ro'yxat (tushuncha + amaliyot)
@@ -48,7 +48,7 @@
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
 | 10 | ✅ Iterator, Generator, Decorator | `██████████` 100% | 10/10 |
 | 11 | ✅ Git va Version Control | `██████████` 100% | 6/6 |
-| 12 | 🔸 Algoritmlar va Ma'lumot Strukturalari | `███░░░░░░░` 33% | 4/12 |
+| 12 | 🔸 Algoritmlar va Ma'lumot Strukturalari | `████░░░░░░` 42% | 5/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
 | 14 | ⬜ Web Asoslari | `░░░░░░░░░░` 0% | 0/10 |
 | 15 | ⬜ Ma'lumotlar Bazasi va Concurrency | `░░░░░░░░░░` 0% | 0/8 |
@@ -60,4 +60,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-20 04:28</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-20 13:02</sub>
