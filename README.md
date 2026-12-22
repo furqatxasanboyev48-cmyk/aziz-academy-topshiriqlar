@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`████████████████░░░░` **80%**  (143/179 mavzu)
+`████████████████░░░░` **80%**  (144/179 mavzu)
 
-- ⭐ Jami ball: **191394**
-- 📤 GitHubga yuborilgan topshiriqlar: **2179**
+- ⭐ Jami ball: **192241**
+- 📤 GitHubga yuborilgan topshiriqlar: **2180**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **Linked List - bog'langan ro'yxat (tushuncha + amaliyot)**
+**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **Hash table - dict qanday ishlaydi (ichki mexanizm)**
 
-➡️ Keyingi mavzu: *Hash table - dict qanday ishlaydi (ichki mexanizm)*
+➡️ Keyingi mavzu: *Tree - kirish: daraxt strukturasi, BST asoslari*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -25,8 +25,8 @@
 - ✅ Izlash ⭐ - Linear search vs Binary search
 - ✅ Stack (stek) - LIFO, list bilan amalga oshirish
 - ✅ Queue (navbat) - FIFO, deque bilan
-- ✅ Linked List - bog'langan ro'yxat (tushuncha + amaliyot)  ← yetgan joyingiz
-- ⬜ Hash table - dict qanday ishlaydi (ichki mexanizm)
+- ✅ Linked List - bog'langan ro'yxat (tushuncha + amaliyot)
+- ✅ Hash table - dict qanday ishlaydi (ichki mexanizm)  ← yetgan joyingiz
 - ⬜ Tree - kirish: daraxt strukturasi, BST asoslari
 - ⬜ 🛠 Loyiha: Algoritmik masalalar to'plami - 10 ta klassik masala
 - ⬜ Mustahkamlash 🔁 - LeetCode uslubidagi masalalar
@@ -48,7 +48,7 @@
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
 | 10 | ✅ Iterator, Generator, Decorator | `██████████` 100% | 10/10 |
 | 11 | ✅ Git va Version Control | `██████████` 100% | 6/6 |
-| 12 | 🔸 Algoritmlar va Ma'lumot Strukturalari | `███████░░░` 67% | 8/12 |
+| 12 | 🔸 Algoritmlar va Ma'lumot Strukturalari | `████████░░` 75% | 9/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
 | 14 | ⬜ Web Asoslari | `░░░░░░░░░░` 0% | 0/10 |
 | 15 | ⬜ Ma'lumotlar Bazasi va Concurrency | `░░░░░░░░░░` 0% | 0/8 |
@@ -60,4 +60,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-22 13:21</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-22 14:31</sub>
