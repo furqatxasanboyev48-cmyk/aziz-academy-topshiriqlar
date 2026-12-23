@@ -4,16 +4,14 @@
 
 ## 📊 Umumiy progress
 
-`████████████████░░░░` **82%**  (146/179 mavzu)
+`████████████████░░░░` **82%**  (147/179 mavzu)
 
-- ⭐ Jami ball: **194574**
-- 📤 GitHubga yuborilgan topshiriqlar: **2224**
+- ⭐ Jami ball: **194999**
+- 📤 GitHubga yuborilgan topshiriqlar: **2225**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **🛠 Loyiha: Algoritmik masalalar to'plami - 10 ta klassik masala**
-
-➡️ Keyingi mavzu: *Mustahkamlash 🔁 - LeetCode uslubidagi masalalar*
+**MODUL 12 — Algoritmlar va Ma'lumot Strukturalari** → **Mustahkamlash 🔁 - LeetCode uslubidagi masalalar**
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -28,8 +26,8 @@
 - ✅ Linked List - bog'langan ro'yxat (tushuncha + amaliyot)
 - ✅ Hash table - dict qanday ishlaydi (ichki mexanizm)
 - ✅ Tree - kirish: daraxt strukturasi, BST asoslari
-- ✅ 🛠 Loyiha: Algoritmik masalalar to'plami - 10 ta klassik masala  ← yetgan joyingiz
-- ⬜ Mustahkamlash 🔁 - LeetCode uslubidagi masalalar
+- ✅ 🛠 Loyiha: Algoritmik masalalar to'plami - 10 ta klassik masala
+- ✅ Mustahkamlash 🔁 - LeetCode uslubidagi masalalar  ← yetgan joyingiz
 
 </details>
 
@@ -48,7 +46,7 @@
 | 9 | ✅ OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████████` 100% | 18/18 |
 | 10 | ✅ Iterator, Generator, Decorator | `██████████` 100% | 10/10 |
 | 11 | ✅ Git va Version Control | `██████████` 100% | 6/6 |
-| 12 | 🔸 Algoritmlar va Ma'lumot Strukturalari | `█████████░` 92% | 11/12 |
+| 12 | ✅ Algoritmlar va Ma'lumot Strukturalari | `██████████` 100% | 12/12 |
 | 13 | ⬜ Regex va Type Hints | `░░░░░░░░░░` 0% | 0/8 |
 | 14 | ⬜ Web Asoslari | `░░░░░░░░░░` 0% | 0/10 |
 | 15 | ⬜ Ma'lumotlar Bazasi va Concurrency | `░░░░░░░░░░` 0% | 0/8 |
@@ -60,4 +58,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-23 07:35</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-23 09:04</sub>
